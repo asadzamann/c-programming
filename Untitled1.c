@@ -3,6 +3,6 @@
 
 int main () {
 
-    printf("Hello Asad");
+    printf("First Name: Asad \nLast Name: Zaman");
     return 0;
 }
